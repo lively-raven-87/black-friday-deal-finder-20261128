@@ -4,25 +4,15 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/lively-raven-87/black-friday-deal-finder-20261128/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/lively-raven-87/black-friday-deal-finder-20261128/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-PriceWatch is a Black Friday deal finder for 28 November 2026: twelve deals
-checked on 29 November 2026 at Amazon, Best Buy, Target and Walmart, each
-with its sale price, list price, computed discount and dollars saved, the
-store link, and the source that supports the price. Four of the twelve sit
-at a new low; one (the KitchenAid mixer) is flagged honestly as a routine
-price. Search, department, store and discount filters all work, every deal
-has its own page, and the layout adapts to a phone. `app/deals.js` holds
-the deals, `app/finder.js` renders and filters them, `app/look.css` styles
-the site, and `main.ts` (standard library only) hands the site in with a
-dossier built by the vendored make.fun library.
+DealHawk is a Black Friday 2026 deal board: 17 real deals at Amazon, Best Buy, Walmart, Target and Newegg, each with its sale price, usual price, discount, store link, check time and source — plus an honest verdict (new low, strong deal or routine) on every one. Search and filters by category, store and discount work on desktop and phone, and every deal opens its own detail page.
 
 ## Run it
 
 ```sh
-node main.ts
+python3 -m http.server 8080 --directory app
 ```
 
-Serve `app/` in a browser to open the site, for example with the kit's
-`serve.ts`, then open `app/index.html` at a desktop and a phone size.
+Then open http://localhost:8080 in a browser.
 
 ---
 
