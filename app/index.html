@@ -1,68 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PriceWatch — Black Friday 2026 Deal Finder</title>
+<title>DealHawk — Black Friday 2026</title>
 <link rel="stylesheet" href="look.css">
 </head>
 <body>
 <header class="masthead">
   <div class="wrap">
-    <p class="eyebrow">BLACK FRIDAY &middot; 28 NOVEMBER 2026</p>
-    <h1>PriceWatch</h1>
-    <p class="tagline">Twelve deals we checked ourselves at the store, with the
-    receipt to prove each price.</p>
+    <p class="brand">DealHawk</p>
+    <h1>Black Friday 2026 deal board</h1>
+    <p class="sub">Real deals, checked by hand against the store's own price — with an honest verdict on each one.</p>
   </div>
 </header>
-
-<div class="wrap">
-  <section class="tally" id="tally" aria-label="Totals"></section>
-
-  <section class="controls" aria-label="Search and filters">
-    <input id="q" type="search" placeholder="Search a product, brand or store&hellip;" autocomplete="off">
-    <label>Department
-      <select id="area"><option value="">All departments</option></select>
-    </label>
-    <label>Store
-      <select id="shop"><option value="">All stores</option></select>
-    </label>
-    <label>At least
-      <select id="minoff">
-        <option value="0">Any discount</option>
-        <option value="25">25% off</option>
-        <option value="40">40% off</option>
-        <option value="50">50% off</option>
-      </select>
-    </label>
-    <label>Sort by
-      <select id="sort">
-        <option value="pct">Biggest discount</option>
-        <option value="saved">Most dollars saved</option>
-        <option value="price">Lowest sale price</option>
-        <option value="az">Name A&ndash;Z</option>
-      </select>
-    </label>
-  </section>
-
-  <p class="countline" id="countline"></p>
-  <main id="board" class="board"></main>
-
-  <section id="detail" class="detail" hidden></section>
-
-  <footer class="foot">
-    <p>Prices were read on 29 November 2026, either on the store&rsquo;s own
-    product page or in a deals roundup that names the store. &ldquo;Was&rdquo;
-    is the store&rsquo;s list or comparable value; the discount is computed
-    from the two prices, never typed in. A deal marked ROUTINE PRICE is one
-    whose sale price matches its usual street price &mdash; the cut is real,
-    the bargain is not.</p>
-    <p>PriceWatch is an independent deal finder. Prices change; check the
-    store link before you buy.</p>
-  </footer>
+<div class="toolbar wrap">
+  <label>Search <input id="q" type="search" placeholder="Try “headphones” or “TV”"></label>
+  <label>Category <select id="cat"><option value="all">All categories</option></select></label>
+  <label>Store <select id="store"><option value="all">All stores</option></select></label>
+  <label>Discount <select id="off"><option value="0">Any discount</option><option value="25">25% off or more</option><option value="40">40% off or more</option><option value="50">50% off or more</option></select></label>
+  <label>Sort <select id="sort"><option value="discount">Biggest discount</option><option value="price">Lowest price</option><option value="saving">Biggest saving</option><option value="newlow">New lows first</option></select></label>
 </div>
-
+<p class="statline wrap" id="statline"></p>
+<main id="board" class="wrap"></main>
+<footer class="wrap">
+  <p>Prices were checked on 28 Nov 2026 (see each deal for its source). Prices move fast on Black Friday — check the live price at the store before you buy. Deal links go to the store's own search for the product. DealHawk is an independent board, not affiliated with any store.</p>
+</footer>
 <script src="deals.js"></script>
-<script src="finder.js"></script>
+<script src="filter.js"></script>
+<script src="browse.js"></script>
 </body>
 </html>
